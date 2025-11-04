@@ -1,0 +1,366 @@
+[
+    {
+        "nome": "Rukkhadevata",
+        "idade": 7000
+    },
+    {
+        "nome": "Morax",
+        "idade": 6000
+    },
+    {
+        "nome": "Focalors",
+        "idade": 3700
+    },
+    {
+        "nome": "Istaroth",
+        "idade": 14000000000
+    },
+    {
+        "nome": "Barbatos",
+        "idade": 2600
+    },
+    {
+        "nome": "Beelzebul",
+        "idade": 2500
+    },
+    {
+        "nome": "Buer",
+        "idade": 500
+    },
+    {
+        "nome": "Naberius",
+        "idade": "???"
+    },
+    {
+        "nome": "Ronova",
+        "idade": "???"
+    },
+    {
+        "nome": "Asmoday",
+        "idade": "???"
+    },
+    {
+        "nome": "Tsaritsa",
+        "idade": 500
+    },
+    {
+        "nome": "Neuvillete",
+        "idade": 1000
+    },
+    {
+        "nome": "Albedo",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Alhaitham",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Aloy",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Amber",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Arataki Itto",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Arlecchino",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Baizhu",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Barbara",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Beidou",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Bennett",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Candace",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Charlotte",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Chevreuse",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Chiori",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Chongyun",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Clorinde",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Collei",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Cyno",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Dehya",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Diluc",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Diona",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Dori",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Eula",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Faruzan",
+        "idade": 100
+    },
+    {
+        "nome": "Fischl",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Freminet",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Gaming",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Ganyu",
+        "idade": 3000
+    },
+    {
+        "nome": "Gorou",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Hu Tao",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Jean",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Kaedehara Kazuha",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Kaeya",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Kamisato Ayaka",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Kamisato Ayato",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Kaveh",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Keqing",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Kirara",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Klee",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Kujou Sara",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Kuki Shinobu",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Layla",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Lisa",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Lynette",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Lyney",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Mika",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Mona",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Navia",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Nilou",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Ningguang",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Noelle",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Qiqi",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Razor",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Rosaria",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Sangonomiya Kokomi",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Sayu",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Shenhe",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Shikanoin Heizou",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Sigewinne",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Sucrose",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Tartaglia (Childe)",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Thoma",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Tighnari",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Viajante (Aether/Lumine)",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Wanderer (Scaramouche)",
+        "idade": 500
+    },
+    {
+        "nome": "Wriothesley",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Xiangling",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Xianyun",
+        "idade": "Milhares de anos"
+    },
+    {
+        "nome": "Xiao",
+        "idade": 2000
+    },
+    {
+        "nome": "Xingqiu",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Xinyan",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Yae Miko",
+        "idade": 500
+    },
+    {
+        "nome": "Yanfei",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Yaoyao",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Yelan",
+        "idade": "Desconhecida"
+    },
+    {
+        "nome": "Yoimiya",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome": "Yun Jin",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome":"Aino",
+        "idade": "Desconhecida "
+    },
+    {
+        "nome":"Chasca",
+        "idade": "Desconhecida "
+    }
+]
